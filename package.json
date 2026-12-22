@@ -1,0 +1,1 @@
+{"description":"ZERO HOUR online beta","engines":{"node":">=18"},"main":"server.js","name":"zero-hour-server","private":true,"scripts":{"start":"node server.js"},"version":"2.0.0"}
